@@ -318,10 +318,8 @@ cambiar `MLFLOW_TRACKING_URL` en `src/config.py`.
 
 ## 14. Contribuciones
 
-| Integrante | Rol | Contribución sustantiva | Rama / PR |
-|---|---|---|---|
-| Kevin Bautista | Coordinación · Evaluación e informe | estructura del repo y `config.py`; `src/evaluation.py`, `src/report.py`, `src/tracking.py`, `train.py`; métrica principal; corrida final y análisis (§9–§12); revisión del PR de Diego | `feat/evaluacion` · PR #_ |
-| Fer | Validación temporal | `src/temporal_split.py`; tabla de cortes y prueba de que la verificación anti-fuga falla sin embargo ([`docs/verificacion_cortes.md`](docs/verificacion_cortes.md)); revisión del PR de Gael | `feat/validacion` · PR #_ |
-| Gael | Modelos | `src/preprocessor.py`, `src/models.py`; prueba de todos los modelos en el corte 1 ([`docs/verificacion_modelos.md`](docs/verificacion_modelos.md)); revisión del PR de Kevin | `feat/modelos` · PR #_ |
+#Kevin Bautista: estructura del repositorio, integración del código en las 4 ramas, corrida #final e informe (README).
+#Gael Torres: revisión de los modelos y comentario de verificación en docs/verificacion_modelos.md
+#Fernando: revisión de la validación temporal y comentario en docs/verificacion_cortes.md
 
 _Generar el historial con:_ `git shortlog -sne` _y_ `git log --pretty="%h %an %s"`.
