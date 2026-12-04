@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.4
+matplotlib>=3.7
+requests>=2.31
+# Opcional: versionamiento de modelos (python train.py --mlflow)
+mlflow>=2.12
