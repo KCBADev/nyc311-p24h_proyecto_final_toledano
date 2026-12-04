@@ -1,21 +1,19 @@
 # NYC 311 · ¿Se cerrará la solicitud en menos de 24 horas?
 
 **Materia:** Introducción a la IA y Machine Learning — CUGDL, UdeG
-**Actividad:** validación temporal y selección de modelos (continuación del ejercicio modular del tema 05)
-**Equipo:** _(nombre del equipo)_
 
-> Las secciones marcadas con 🔄 las genera automáticamente `python train.py` (quedan entre
-> comentarios `<!-- AUTO:... -->`). El resto del texto lo escribe y revisa el equipo.
+Actividad::validación temporal y selección de modeloss del ejercicio modular del tema 05)
 
----
+Equipo: Gael, Fernándo, Kevin Bautista.
 
-## 1. Objetivo
+
+1. Objetivo
 
 Determinar qué modelo de clasificación predice mejor si una solicitud al sistema **NYC 311** se
 cerrará en **menos de 24 horas**, haciendo la predicción **en el momento en que se registra la
 solicitud** y entrenando sólo con información que ya estaba disponible en esa fecha.
 
-## 2. Fuente de datos
+2. Fuente de datos
 
 * **Conjunto:** *311 Service Requests from 2010 to Present* — NYC Open Data
   (`https://data.cityofnewyork.us/resource/erm2-nwe9.json`, API Socrata).
