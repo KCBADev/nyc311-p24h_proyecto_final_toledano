@@ -1,0 +1,38 @@
+{
+  "modelo": "Gradient boosting (HistGB)",
+  "config": "l2_regularization=1.0, learning_rate=0.05, max_depth=None",
+  "validacion": {
+    "roc_auc": 0.9348049247928429,
+    "balanced_accuracy": 0.8759825427479101,
+    "f1": 0.8686608098322389,
+    "precision": 0.9394704834530422,
+    "recall": 0.8085083493355637,
+    "accuracy": 0.8770743529070774
+  },
+  "prueba": {
+    "roc_auc": 0.9345957544385554,
+    "balanced_accuracy": 0.8644821277695904,
+    "f1": 0.8650053508637823,
+    "precision": 0.9327398615232443,
+    "recall": 0.806442417331813,
+    "accuracy": 0.8562123432665689
+  },
+  "referencia_prueba": {
+    "roc_auc": 0.5,
+    "balanced_accuracy": 0.5,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "accuracy": 0.4287575313466862
+  },
+  "matriz_confusion": [
+    [
+      2429,
+      204
+    ],
+    [
+      679,
+      2829
+    ]
+  ]
+}
