@@ -321,7 +321,6 @@ cambiar `MLFLOW_TRACKING_URL` en `src/config.py`.
 | Integrante | Rol | Contribución sustantiva | Rama / PR |
 |---|---|---|---|
 | Kevin Bautista | Coordinación · Evaluación e informe | estructura del repo y `config.py`; `src/evaluation.py`, `src/report.py`, `src/tracking.py`, `train.py`; métrica principal; corrida final y análisis (§9–§12); revisión del PR de Diego | `feat/evaluacion` · PR #_ |
-| Diego | Datos y target | `src/io.py`, `src/target.py`, caché de datos; verificación de conteos y del target ([`docs/verificacion_datos.md`](docs/verificacion_datos.md)); revisión del PR de Fer | `feat/datos` · PR #_ |
 | Fer | Validación temporal | `src/temporal_split.py`; tabla de cortes y prueba de que la verificación anti-fuga falla sin embargo ([`docs/verificacion_cortes.md`](docs/verificacion_cortes.md)); revisión del PR de Gael | `feat/validacion` · PR #_ |
 | Gael | Modelos | `src/preprocessor.py`, `src/models.py`; prueba de todos los modelos en el corte 1 ([`docs/verificacion_modelos.md`](docs/verificacion_modelos.md)); revisión del PR de Kevin | `feat/modelos` · PR #_ |
 
