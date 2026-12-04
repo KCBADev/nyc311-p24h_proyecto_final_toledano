@@ -16,4 +16,4 @@ label_known_at = created_date + 24 h en todas las filas: True
 
 ## Comentario
 
-(_Se eliminan 273 solicitudes sin closed_date y 631 cerradas en 150 s o menos (cierres administrativos o con fecha errónea; 9 cerraron antes de crearse). Quedan 33,908 solicitudes, con 56.6 % de P_24h = 1, así que las clases están casi balanceadas. label_known_at = created_date + 24 h marca cuándo la etiqueta queda decidida: a esa hora ya se sabe si cerró a tiempo o no. Sirve para comprobar que en cada corte sólo se entrena con etiquetas que ya se conocían.n.)_
+#Se eliminan 273 solicitudes sin closed_date y 631 cerradas en 150 s o menos (cierres #administrativos o con fecha errónea; 9 cerraron antes de crearse). Quedan 33,908 solicitudes, #con 56.6 % de P_24h = 1, así que las clases están casi balanceadas. label_known_at = #created_date + 24 h marca cuándo la etiqueta queda decidida: a esa hora ya se sabe si cerró a #tiempo o no. Sirve para comprobar que en cada corte sólo se entrena con etiquetas que ya se #conocían.

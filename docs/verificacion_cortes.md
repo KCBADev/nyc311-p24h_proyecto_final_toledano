@@ -20,4 +20,4 @@ Falló como se esperaba -> AssertionError: Corte 1: etiqueta aún desconocida
 
 ## Comentario
 
-_(La ventana deslizante de 10 días hace que todos los cortes entrenen con un volumen parecido, así que se pueden comparar, y sigue los cambios recientes: la proporción de P_24h pasó de 61 % a 44–57 % entre cortes. El día de embargo es igual al horizonte del target: una solicitud del último día de entrenamiento sólo tiene etiqueta 24 h después, y ese día queda libre antes de validar. La prueba con GAP_DAYS = 0 falla, lo que demuestra que la verificación sí detecta el uso de etiquetas que todavía no se conocían.)_
+#La ventana deslizante de 10 días hace que todos los cortes entrenen con un volumen parecido, #así que se pueden comparar, y sigue los cambios recientes: la proporción de P_24h pasó de 61 % #a 44–57 % entre cortes. El día de embargo es igual al horizonte del target: una solicitud del #último día de entrenamiento sólo tiene etiqueta 24 h después, y ese día queda libre antes de #validar. La prueba con GAP_DAYS = 0 falla, lo que demuestra que la verificación sí detecta el #uso de etiquetas que todavía no se conocían.
